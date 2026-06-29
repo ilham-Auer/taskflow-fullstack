@@ -176,3 +176,6 @@ FRONTEND_URL=http://localhost:80
 ```
 
 > Le fichier `.env` n'est jamais versionné (inclus dans `.gitignore`).
+ ## Collaboration
+
+This project was developed as part of a university team project. Each team member was responsible for specific features. In addition to my assigned tasks, I contributed to debugging, integration, and resolving issues across different parts of the application to ensure the project worked correctly.
